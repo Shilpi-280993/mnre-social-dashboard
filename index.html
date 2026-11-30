@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MNRE Social Media Dashboard</title>
-<meta name="page-version" content="202611301315">
+<meta name="page-version" content="202611301332">
 <script>
-(function () { try { var me = "202611301315"; fetch(location.pathname + "?cb=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.text(); }).then(function (t) { var m = t.match(/name="page-version" content="([^"]+)"/); if (m && m[1] !== me && location.search.indexOf("v=" + m[1]) < 0) { location.replace(location.pathname + "?v=" + encodeURIComponent(m[1])); } }).catch(function () {}); } catch (e) {} })();
+(function () { try { var me = "202611301332"; fetch(location.pathname + "?cb=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.text(); }).then(function (t) { var m = t.match(/name="page-version" content="([^"]+)"/); if (m && m[1] !== me && location.search.indexOf("v=" + m[1]) < 0) { location.replace(location.pathname + "?v=" + encodeURIComponent(m[1])); } }).catch(function () {}); } catch (e) {} })();
 </script>
 
 <style>
@@ -377,11 +377,11 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
           <tbody data-draw="matrix_rows"></tbody>
         </table>
       </div>
-      <p class="mn-note">– means the platform does not report that figure, or it was not read. Views are impressions on X. On X, replies are counted as comments and reposts as shares. YouTube follows are net new subscribers. † Counted on the posts published in each week, so not comparable with the account totals, and the two weeks had different numbers of posts. Both weeks’ post figures were read on 30 Nov, so the older posts had longer to gather them. Compare each platform only with its own earlier week: platforms count views differently, and reach is a unique count that cannot be added across platforms. Paid reach is zero because no ad campaigns were found in MNRE's own ad accounts, so reach is treated as organic; ads run from other accounts would not show. Instagram follows cover 23–28 Nov, as 29 Nov was not yet reported; YouTube’s 29 Nov may still rise a little.</p>
+      <p class="mn-note">– means the platform does not report that figure, or it was not read. Views are impressions on X. On X, replies are counted as comments and reposts as shares. YouTube follows are net new subscribers. † Counted on the posts published in each week, so not comparable with the account totals, and the two weeks had different numbers of posts. Both weeks’ post figures were read on 30 Nov, so the older posts had longer to gather them. Engagement rate is total interactions divided by reach on Instagram and Facebook (approximate, as Meta rounds reach) and engagements divided by impressions on X, so the rates are not comparable across platforms. Compare each platform only with its own earlier week: platforms count views differently, and reach is a unique count that cannot be added across platforms. Paid reach is zero because no ad campaigns were found in MNRE's own ad accounts, so reach is treated as organic; ads run from other accounts would not show. Instagram follows cover 23–28 Nov, as 29 Nov was not yet reported; YouTube’s 29 Nov may still rise a little.</p>
     </div>
     <div class="mn-tabpanel" id="pane-instagram" role="tabpanel" aria-labelledby="tab-instagram" hidden>
       <div class="mn-card"><div class="mn-scroll" data-draw="card" data-platform="Instagram" data-source="metrics"></div>
-        <p class="mn-note">† Counted on the posts published in each week, so not comparable with the account totals above it. Both weeks were read on 30 Nov, so the older posts had a week longer to gather them. Reel watch time per view covers all 8 reels in the latest week and 4 of 5 in the week before, where one figure was in a unit that does not fit. New follows in the latest week cover 23–28 Nov, as Meta had not reported 29 Nov. Paid reach is zero because no ad campaigns were found in MNRE's own ad accounts.</p></div>
+        <p class="mn-note">† Counted on the posts published in each week, so not comparable with the account totals above it. Both weeks were read on 30 Nov, so the older posts had a week longer to gather them. Reel watch time per view covers all 8 reels in the latest week and 4 of 5 in the week before, where one figure was in a unit that does not fit. New follows in the latest week cover 23–28 Nov, as Meta had not reported 29 Nov. Engagement rate is total interactions divided by reach, and is approximate because Meta rounds reach. Paid reach is zero because no ad campaigns were found in MNRE's own ad accounts.</p></div>
       <div class="mn-grid">
         <div class="mn-card">
           <h3>Instagram, daily views</h3>
@@ -395,7 +395,7 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
     </div>
     <div class="mn-tabpanel" id="pane-facebook" role="tabpanel" aria-labelledby="tab-facebook" hidden>
       <div class="mn-card"><div class="mn-scroll" data-draw="card" data-platform="Facebook" data-source="metrics"></div>
-        <p class="mn-note">† Counted on the items Meta lists as published in each week, so not comparable with the account totals above it. Both weeks were read on 30 Nov, and the reel cross-posted in 16–22 Nov is not split out. Facebook has no saves figure. Paid viewers is zero because no ad campaigns were found in MNRE's own ad accounts.</p></div>
+        <p class="mn-note">† Counted on the items Meta lists as published in each week, so not comparable with the account totals above it. Both weeks were read on 30 Nov, and the reel cross-posted in 16–22 Nov is not split out. Facebook has no saves figure. Engagement rate is total interactions divided by viewers, and is approximate because Meta rounds viewers. Paid viewers is zero because no ad campaigns were found in MNRE's own ad accounts.</p></div>
       <div class="mn-grid">
         <div class="mn-card">
           <h3>Facebook, daily views</h3>
@@ -436,7 +436,7 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
         <h4 class="mn-ni">Needs improvement</h4>
         <ul class="mn-sumlist">
           <li>More posts did not bring more Instagram views: they changed by <b data-draw="m" data-m="Instagram:views:chg">—</b>. The week before had the GTA-themed posts.</li>
-          <li>Few people click through: <b data-draw="m" data-m="Instagram:link_clicks:cur">—</b> link clicks on Instagram and <b data-draw="m" data-m="Facebook:link_clicks:cur">—</b> on Facebook.</li>
+          <li>Fewer accounts were reached: Instagram reach changed by <b data-draw="m" data-m="Instagram:reach:chg">—</b> and Facebook viewers by <b data-draw="m" data-m="Facebook:reach:chg">—</b>.</li>
           <li>Comments need attention: <b data-draw="o" data-o="2026-11-23:All platforms:spam">—</b> of <b data-draw="o" data-o="2026-11-23:All platforms:read">—</b> read were spam or promotions, and one asks for more time on a PM-KUSUM date of 30 Nov.</li>
         </ul>
       </div>
@@ -446,27 +446,27 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
         <ul class="mn-sumlist">
           <li>PM Surya Ghar reels led: the top two drew <b data-draw="t" data-t="Instagram:1:views">—</b> and <b data-draw="t" data-t="Instagram:2:views">—</b> views.</li>
           <li>Output rose from <b data-draw="pc" data-pc="Instagram:posts:prev">—</b> posts to <b data-draw="pc" data-pc="Instagram:posts:cur">—</b>, <b data-draw="pc" data-pc="Instagram:reels:cur">—</b> of them reels.</li>
-          <li>People saved more: saves went from <b data-draw="m" data-m="Instagram:saves:prev">—</b> to <b data-draw="m" data-m="Instagram:saves:cur">—</b>.</li>
+          <li>Those reached engaged more: the engagement rate went up from <b data-draw="m" data-m="Instagram:engagement_rate:prev">—</b> to <b data-draw="m" data-m="Instagram:engagement_rate:cur">—</b> percent, and saves from <b data-draw="m" data-m="Instagram:saves:prev">—</b> to <b data-draw="m" data-m="Instagram:saves:cur">—</b>.</li>
         </ul>
         <h4 class="mn-ni">Needs improvement</h4>
         <ul class="mn-sumlist">
           <li>Views changed by <b data-draw="m" data-m="Instagram:views:chg">—</b> and reach by <b data-draw="m" data-m="Instagram:reach:chg">—</b>.</li>
           <li>Reel watch time per view slipped from <b data-draw="m" data-m="Instagram:reel_watch_sec_per_view:prev">—</b> to <b data-draw="m" data-m="Instagram:reel_watch_sec_per_view:cur">—</b> seconds.</li>
-          <li>Link clicks stayed at <b data-draw="m" data-m="Instagram:link_clicks:cur">—</b>. New follows changed by <b data-draw="m" data-m="Instagram:new_follows:chg">—</b> (six days against seven).</li>
+          <li>New follows changed by <b data-draw="m" data-m="Instagram:new_follows:chg">—</b> (six days against seven).</li>
         </ul>
       </div>
       <div class="mn-card mn-sum">
         <h3>Facebook</h3>
         <h4 class="mn-gw">Going well</h4>
         <ul class="mn-sumlist">
-          <li>Views changed by <b data-draw="m" data-m="Facebook:views:chg">—</b> and interactions by <b data-draw="m" data-m="Facebook:engagements:chg">—</b>.</li>
+          <li>The engagement rate went up from <b data-draw="m" data-m="Facebook:engagement_rate:prev">—</b> to <b data-draw="m" data-m="Facebook:engagement_rate:cur">—</b> percent, with views changing by <b data-draw="m" data-m="Facebook:views:chg">—</b> and interactions by <b data-draw="m" data-m="Facebook:engagements:chg">—</b>.</li>
           <li>Posting rose from <b data-draw="pc" data-pc="Facebook:posts:prev">—</b> posts to <b data-draw="pc" data-pc="Facebook:posts:cur">—</b>, <b data-draw="pc" data-pc="Facebook:reels:cur">—</b> of them reels.</li>
           <li>Page visits changed by <b data-draw="m" data-m="Facebook:profile_visits:chg">—</b> to <b data-draw="m" data-m="Facebook:profile_visits:cur">—</b>.</li>
         </ul>
         <h4 class="mn-ni">Needs improvement</h4>
         <ul class="mn-sumlist">
           <li>New follows changed by <b data-draw="m" data-m="Facebook:new_follows:chg">—</b> to <b data-draw="m" data-m="Facebook:new_follows:cur">—</b>.</li>
-          <li>Link clicks went from <b data-draw="m" data-m="Facebook:link_clicks:prev">—</b> to <b data-draw="m" data-m="Facebook:link_clicks:cur">—</b>.</li>
+          <li>Viewers changed by <b data-draw="m" data-m="Facebook:reach:chg">—</b> to <b data-draw="m" data-m="Facebook:reach:cur">—</b>.</li>
           <li>Reach per post is small: the best post got <b data-draw="t" data-t="Facebook:1:views">—</b> views on a page with about 86,000 followers.</li>
         </ul>
       </div>
@@ -559,7 +559,7 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
 </div>
 
 
-<p class="foot">Snapshot of data pulled on 30 November 2026 from the MNRE accounts on Meta Business Suite, Instagram, YouTube Studio, X Analytics and the ad managers. Page updated 30 Nov 2026, 13:15 IST.</p>
+<p class="foot">Snapshot of data pulled on 30 November 2026 from the MNRE accounts on Meta Business Suite, Instagram, YouTube Studio, X Analytics and the ad managers. Page updated 30 Nov 2026, 13:32 IST.</p>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script>
@@ -612,8 +612,8 @@ const parseDay = d3.utcParse('%Y-%m-%d');
 const dayLabel = d3.utcFormat('%-d %b');
 
 const METRIC_DEFS = {
-  Instagram: [['views', 'Views', 'n'], ['reach', 'Reach, organic', 'n'], ['reach_paid', 'Reach, paid (ads)', 'n'], ['engagements', 'Total interactions', 'n'], ['likes', 'Likes \u2020', 'n'], ['comments', 'Comments \u2020', 'n'], ['shares', 'Shares \u2020', 'n'], ['saves', 'Saves \u2020', 'n'], ['reel_watch_sec_per_view', 'Reel watch time per view, seconds \u2020', 'sec'], ['profile_visits', 'Profile visits', 'n'], ['new_follows', 'New follows', 'n'], ['link_clicks', 'Link clicks', 'n']],
-  Facebook: [['views', 'Views', 'n'], ['reach', 'Viewers, organic', 'n'], ['reach_paid', 'Viewers, paid (ads)', 'n'], ['engagements', 'Total interactions', 'n'], ['likes', 'Reactions \u2020', 'n'], ['comments', 'Comments \u2020', 'n'], ['shares', 'Shares \u2020', 'n'], ['profile_visits', 'Page visits', 'n'], ['new_follows', 'New follows', 'n'], ['link_clicks', 'Link clicks', 'n']],
+  Instagram: [['views', 'Views', 'n'], ['reach', 'Reach, organic', 'n'], ['reach_paid', 'Reach, paid (ads)', 'n'], ['engagements', 'Total interactions', 'n'], ['engagement_rate', 'Engagement rate, interactions ÷ reach (%)', 'pct'], ['likes', 'Likes \u2020', 'n'], ['comments', 'Comments \u2020', 'n'], ['shares', 'Shares \u2020', 'n'], ['saves', 'Saves \u2020', 'n'], ['reel_watch_sec_per_view', 'Reel watch time per view, seconds \u2020', 'sec'], ['profile_visits', 'Profile visits', 'n'], ['new_follows', 'New follows', 'n']],
+  Facebook: [['views', 'Views', 'n'], ['reach', 'Viewers, organic', 'n'], ['reach_paid', 'Viewers, paid (ads)', 'n'], ['engagements', 'Total interactions', 'n'], ['engagement_rate', 'Engagement rate, interactions ÷ viewers (%)', 'pct'], ['likes', 'Reactions \u2020', 'n'], ['comments', 'Comments \u2020', 'n'], ['shares', 'Shares \u2020', 'n'], ['profile_visits', 'Page visits', 'n'], ['new_follows', 'New follows', 'n']],
   YouTube: [['views', 'Views', 'n'], ['impressions', 'Thumbnail impressions', 'n'], ['ctr', 'Thumbnail click-through (%)', 'pct'], ['watch_hours', 'Watch time (hours)', 'hours'], ['new_follows', 'Net new subscribers', 'n']],
   X: [['views', 'Impressions', 'n'], ['engagements', 'Total engagements', 'n'], ['engagement_rate', 'Engagement rate (%)', 'pct'], ['likes', 'Likes', 'n'], ['replies', 'Replies', 'n'], ['reposts', 'Reposts', 'n'], ['profile_visits', 'Profile visits', 'n']]
 };
@@ -717,7 +717,7 @@ dash.calc('tiles', {
 
 dash.calc('metrics', {
   title: 'Weekly metrics with change',
-  description: 'Each platform metric for the latest Monday to Sunday week, the week before, and the change between them (percent for counts, points for rates). Likes, comments, shares, saves and reel watch time come from the posts published that week; paid reach is zero where no ad campaigns were found.',
+  description: 'Each platform metric for the latest Monday to Sunday week, the week before, and the change between them (percent for counts, points for rates). Likes, comments, shares, saves and reel watch time come from the posts published that week; paid reach is zero where no ad campaigns were found. Instagram and Facebook engagement rate is total interactions divided by reach.',
   inputs: ['weekly', 'engagement', 'paid'],
   fn: (weekly, engagement, paid) => {
     const rec = (p, w) => {
@@ -725,7 +725,9 @@ dash.calc('metrics', {
       if (!base) return {};
       const eng = engagement.find((r) => r.platform === p && r.week_start === w) || {};
       const pd = paid.find((r) => r.platform === p);
-      return Object.assign({}, base, eng, { reach_paid: pd && pd.ads_found === 'None' ? 0 : null });
+      const row = Object.assign({}, base, eng, { reach_paid: pd && pd.ads_found === 'None' ? 0 : null });
+      if ((p === 'Instagram' || p === 'Facebook') && row.engagements !== undefined && row.reach) row.engagement_rate = Math.round((row.engagements / row.reach) * 1000) / 10;
+      return row;
     };
     const starts = Array.from(new Set(weekly.map((r) => r.week_start))).sort();
     const cur = starts[starts.length - 1];
@@ -1245,7 +1247,7 @@ dash.draw('matrix_rows', (tb) => {
     ['engagements', 'Total interactions'], ['engagement_rate', 'Engagement rate (%)'],
     ['likes', 'Likes'], ['comments', 'Comments'], ['shares', 'Shares'], ['saves', 'Saves'],
     ['reel_watch_sec_per_view', 'Reel watch time per view (seconds)'], ['watch_hours', 'Watch time (hours)'],
-    ['profile_visits', 'Profile or page visits'], ['new_follows', 'New followers'], ['link_clicks', 'Link clicks']
+    ['profile_visits', 'Profile or page visits'], ['new_follows', 'New followers']
   ];
   const alt = { X: { comments: 'replies', shares: 'reposts' } };
   const postLevel = ['likes', 'comments', 'shares', 'saves', 'reel_watch_sec_per_view'];
